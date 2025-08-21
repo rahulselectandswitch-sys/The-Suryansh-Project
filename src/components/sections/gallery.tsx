@@ -13,12 +13,12 @@ const videos = [
 ];
 
 const galleryImages = [
-  { src: 'https://placehold.co/600x400.png', alt: 'Band performing on stage with blue lights', aiHint: 'band performance' },
-  { src: 'https://placehold.co/600x400.png', alt: 'Close-up of a guitarist playing', aiHint: 'guitarist solo' },
-  { src: 'https://placehold.co/600x400.png', alt: 'Lead singer in a passionate performance', aiHint: 'singer portrait' },
-  { src: 'https://placehold.co/600x400.png', alt: 'Drummer in action during a concert', aiHint: 'drummer action' },
-  { src: 'https://placehold.co/600x400.png', alt: 'The full band posing for a photo', aiHint: 'band portrait' },
-  { src: 'https://placehold.co/600x400.png', alt: 'Audience enjoying the show', aiHint: 'concert crowd' },
+  { src: '/gallery/photo1.jpg', alt: 'Band performing on stage with blue lights', aiHint: 'band performance' },
+  { src: '/gallery/photo2.jpg', alt: 'Close-up of a guitarist playing', aiHint: 'guitarist solo' },
+  { src: '/gallery/photo3.jpg', alt: 'Lead singer in a passionate performance', aiHint: 'singer portrait' },
+  { src: '/gallery/photo4.jpg', alt: 'Drummer in action during a concert', aiHint: 'drummer action' },
+  { src: '/gallery/photo5.jpg', alt: 'The full band posing for a photo', aiHint: 'band portrait' },
+  { src: '/gallery/photo6.jpg', alt: 'Audience enjoying the show', aiHint: 'concert crowd' },
 ];
 
 const recentEvents = [
