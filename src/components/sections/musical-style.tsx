@@ -5,19 +5,19 @@ const styles = [
     icon: Mic,
     title: 'Soulful Interpretations',
     description: 'We breathe new life into every song with unique arrangements and heartfelt, soulful vocals.',
-    videoId: 'LRVeMzzPans', // Replace with your YouTube video ID
+    videoId: 'OZnfLvs2NlU',
   },
   {
     icon: GitMerge,
     title: 'Genre Fusion',
     description: 'Our performances are a rich tapestry of genres, seamlessly blending Pop, Sufi, Bollywood, and Retro classics.',
-    videoId: 'WT1o011upGA', // Replace with your YouTube video ID
+    videoId: 'YzVgN6q_E0A',
   },
   {
     icon: Trophy,
     title: 'Live Excellence',
     description: 'Known for our dynamic and engaging live shows, we create an unforgettable experience for every audience.',
-    videoId: 'jini5G6nk1E', // Replace with your YouTube video ID
+    videoId: 'kyQEIUCoF0o',
   },
 ];
 
