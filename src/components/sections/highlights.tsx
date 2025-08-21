@@ -5,19 +5,19 @@ const highlights = [
     icon: Gem,
     title: 'Exceptional Talent',
     description: 'Our ensemble is composed of seasoned musicians, each bringing a unique flair and mastery to their craft.',
-    videoId: 'VIDEO_ID_1', // Replace with your YouTube video ID
+    videoId: 'LRVeMzzPans', // Replace with your YouTube video ID
   },
   {
     icon: Music,
     title: 'Versatile Musical Range',
     description: 'From timeless classics to modern hits, our repertoire spans genres and eras, tailored to any occasion.',
-    videoId: 'VIDEO_ID_2', // Replace with your YouTube video ID
+    videoId: 'WT1o011upGA', // Replace with your YouTube video ID
   },
   {
     icon: Users,
     title: 'Flexible Configurations',
     description: 'We offer scalable setups, from an intimate duo to a full five-piece band, to perfectly match your event\'s ambiance.',
-    videoId: 'VIDEO_ID_3', // Replace with your YouTube video ID
+    videoId: 'jini5G6nk1E', // Replace with your YouTube video ID
   },
 ];
 
