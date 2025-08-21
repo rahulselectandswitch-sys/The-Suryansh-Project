@@ -62,30 +62,13 @@ export function Gallery() {
           </p>
         </div>
 
-        <Tabs defaultValue="photos" className="mt-12">
+        <Tabs defaultValue="videos" className="mt-12">
           <TabsList className="grid w-full grid-cols-2 sm:grid-cols-4 h-auto">
-            <TabsTrigger value="photos">Photos</TabsTrigger>
             <TabsTrigger value="videos">Videos</TabsTrigger>
+            <TabsTrigger value="photos">Photos</TabsTrigger>
             <TabsTrigger value="events">Recent Events</TabsTrigger>
             <TabsTrigger value="album">Latest Album</TabsTrigger>
           </TabsList>
-
-          <TabsContent value="photos" className="mt-8">
-            <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 md:grid-cols-3">
-              {galleryImages.map((image, index) => (
-                <div key={index} className="group relative aspect-w-16 aspect-h-9 overflow-hidden rounded-lg shadow-lg">
-                  <Image
-                    src={image.src}
-                    alt={image.alt}
-                    fill
-                    className="object-cover transition-transform duration-300 group-hover:scale-105"
-                    data-ai-hint={image.aiHint}
-                  />
-                  <div className="absolute inset-0 bg-black/20 group-hover:bg-black/40 transition-colors" />
-                </div>
-              ))}
-            </div>
-          </TabsContent>
 
           <TabsContent value="videos" className="mt-8">
             <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 md:grid-cols-3">
@@ -103,6 +86,23 @@ export function Gallery() {
                     <div className="relative z-10 flex flex-col items-center justify-center h-full p-6 text-center text-white">
                         <h3 className="text-xl font-bold font-headline">{video.title}</h3>
                     </div>
+                </div>
+              ))}
+            </div>
+          </TabsContent>
+
+          <TabsContent value="photos" className="mt-8">
+            <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 md:grid-cols-3">
+              {galleryImages.map((image, index) => (
+                <div key={index} className="group relative aspect-w-16 aspect-h-9 overflow-hidden rounded-lg shadow-lg">
+                  <Image
+                    src={image.src}
+                    alt={image.alt}
+                    fill
+                    className="object-cover transition-transform duration-300 group-hover:scale-105"
+                    data-ai-hint={image.aiHint}
+                  />
+                  <div className="absolute inset-0 bg-black/20 group-hover:bg-black/40 transition-colors" />
                 </div>
               ))}
             </div>
